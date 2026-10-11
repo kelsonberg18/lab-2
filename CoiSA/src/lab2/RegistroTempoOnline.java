@@ -1,5 +1,8 @@
 package lab2;
 
+/**
+ * Classe que analisa o tempo de estudo e o tempo esperado para cada disciplina de 60 horas
+ */
 public class RegistroTempoOnline {
     private String nomeDisciplina;
     private int tempoInvestido;

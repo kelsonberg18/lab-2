@@ -10,7 +10,7 @@ public class Descanso {
         this.statusGeral = "cansado";
 
     }
-    // metodo que vai ser usado como parametro no main para calcular se tá cansado ou não
+    // metodo que vai ser usado como parametro no main para calcular se está cansado ou não
     public void defineHorasDescanso(int valor) {
         horasDescanso = valor;
     }
